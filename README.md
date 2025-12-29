@@ -1,0 +1,2 @@
+# zuoye
+STM32G030C8TX
